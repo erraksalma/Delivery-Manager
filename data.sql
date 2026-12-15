@@ -107,3 +107,15 @@ VALUES ('M28', 'Matériel électrique', 220, 'delivered', '2026-12-11', 3);
 
 INSERT INTO deliveries (order_reference, description, amount, status, delivery_date, courier_id)
 VALUES ('M29', 'Livraison de décoration', 100, 'pending', '2026-12-14', 4);
+
+-- Update the amount for delivery with id3
+
+UPDATE deliveries
+    -> SET amount = 120
+    -> WHERE id = 3;
+
+
+--- Delete the delivery with id2
+
+ DELETE FROM deliveries 
+    -> WHERE id = 2;
