@@ -108,6 +108,20 @@ VALUES ('M28', 'Matériel électrique', 220, 'delivered', '2026-12-11', 3);
 INSERT INTO deliveries (order_reference, description, amount, status, delivery_date, courier_id)
 VALUES ('M29', 'Livraison de décoration', 100, 'pending', '2026-12-14', 4);
 
+--- jai ajouter ces insertion car j avais insere au lieu du livreur 6 dans couries 7
+mysql> INSERT INTO deliveries
+    -> (order_reference, description, amount, status, delivery_date, courier_id)
+    -> VALUES
+    -> ('M7', 'Colis lectronique', 650.00, 'delivered', '2026-09-20', 1),
+    -> ('M13', 'Matriel informatique', 850.00, 'pending', '2026-10-14', 1),
+    -> ('M19', 'Livraison de meubles', 1500.00, 'delivered', '2026-11-12', 1),
+    -> ('M25', 'Colis professionnel', 2500.00, 'delivered', '2026-12-05', 1),
+    -> ('M30', 'Livraison de vtements', 750.00, 'pending', '2026-08-15', 3);
+Query OK, 5 rows affected (0.02 sec)
+Records: 5  Duplicates: 0  Warnings: 0
+
+mysql> 
+
 -- Update the amount for delivery with id3
 
 UPDATE deliveries
